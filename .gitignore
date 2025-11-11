@@ -1,0 +1,9 @@
+node_modules/
+*.json
+!package.json
+debug.html
+*.log
+dist/
+*.tsbuildinfo
+
+

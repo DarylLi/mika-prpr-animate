@@ -1,0 +1,36 @@
+{
+  "name": "ntdm-crawler",
+  "version": "1.0.0",
+  "description": "爬取NT动漫网站每周放送列表数据",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "tsdown-build": "tsdown -d ./tsdown-output --format cjs",
+    "build:watch": "tsc --watch",
+    "start": "npm run build && node dist/index.js",
+    "tsdown-start": "npm run tsdown-build && node ./tsdown-output/index.cjs",
+    "start:dev": "node dist/index.js",
+    "clean": "rimraf dist tsdown-output"
+  },
+  "keywords": [
+    "crawler",
+    "anime",
+    "scraper",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "rimraf": "^5.0.5",
+    "rolldown-plugin-dts": "^0.17.5",
+    "tsdown": "^0.16.1",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
